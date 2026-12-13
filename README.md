@@ -1,6 +1,6 @@
-# Beyond the inter-patient split: five sources of data leakage in MIT-BIH heartbeat classification
+# Evaluation choices, not better models: five sources of data leakage in MIT-BIH heartbeat classification
 
-Code and results for the paper *"Beyond the inter-patient split: quantifying five sources of data leakage in MIT-BIH heartbeat classification"* (Z. Bagheri, submitted).
+Code and results for the paper *"Evaluation choices, not better models: quantifying five sources of data leakage in MIT-BIH heartbeat classification"* (Z. Bagheri, submitted).
 
 Starting from a leakage-free inter-patient pipeline (train DS1, test DS2, automatic beat detection), the code introduces one leakage source at a time and measures its effect with four model families (logistic regression, random forest, MLP, 1-D CNN):
 
